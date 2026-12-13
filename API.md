@@ -4,6 +4,8 @@
 
 ### RdsScheduler <a name="RdsScheduler" id="cdk-rds-scheduler.RdsScheduler"></a>
 
+- *Implements:* constructs.IConstruct, constructs.IDependable
+
 A scheduler for RDS instances or clusters.
 
 #### Initializers <a name="Initializers" id="cdk-rds-scheduler.RdsScheduler.Initializer"></a>

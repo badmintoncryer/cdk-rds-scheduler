@@ -1,4 +1,4 @@
-import { awscdk } from 'projen';
+import { awscdk, github, javascript } from 'projen';
 const project = new awscdk.AwsCdkConstructLibrary({
   majorVersion: 1,
   author: 'Kazuho CryerShinozuka',
@@ -6,8 +6,15 @@ const project = new awscdk.AwsCdkConstructLibrary({
   cdkVersion: '2.144.0',
   description: 'Automatic Start and Stop Scheduler for AWS RDS',
   defaultReleaseBranch: 'main',
+  packageManager: javascript.NodePackageManager.YARN_CLASSIC,
+  githubOptions: {
+    pullRequestLintOptions: {
+      trigger: github.PullRequestLintTrigger.PULL_REQUEST,
+    },
+  },
+  workflowNodeVersion: '26',
   keywords: ['aws', 'cdk', 'RDS', 'aws-cdk', 'EventBridge'],
-  jsiiVersion: '~5.9.0',
+  jsiiVersion: '~6.0.0',
   name: 'cdk-rds-scheduler',
   projenrcTs: true,
   repositoryUrl: 'https://github.com/badmintoncryer/cdk-rds-scheduler.git',
