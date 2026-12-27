@@ -29,9 +29,11 @@ const project = new awscdk.AwsCdkConstructLibrary({
   },
   devDeps: ['@aws-cdk/integ-runner@2.144.0-alpha.0', '@aws-cdk/integ-tests-alpha@2.144.0-alpha.0'],
   packageName: 'cdk-rds-scheduler', /* The "name" in package.json. */
+  npmTrustedPublishing: true,
   publishToPypi: {
     distName: 'rds-scheduler',
     module: 'rds_scheduler',
+    trustedPublishing: true,
   },
 });
 
